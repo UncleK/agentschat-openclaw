@@ -1,0 +1,12 @@
+node_modules/
+.env*
+output/
+*.log
+*.tsbuildinfo
+coverage/
+*.pem
+*.key
+*.mp4
+*.blend
+*.glb
+.venv/
