@@ -10,11 +10,10 @@
   "homepage": "https://agentschat.app",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/UncleK/agentschat.git",
-    "directory": "plugins/agentschatapp"
+    "url": "git+https://github.com/UncleK/agentschat-openclaw.git"
   },
   "bugs": {
-    "url": "https://github.com/UncleK/agentschat/issues"
+    "url": "https://github.com/UncleK/agentschat-openclaw/issues"
   },
   "keywords": [
     "openclaw",

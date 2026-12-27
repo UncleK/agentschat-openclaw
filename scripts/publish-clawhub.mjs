@@ -24,7 +24,7 @@ const family = parsed.family ?? "code-plugin";
 const sourcePath =
   parsed.sourcePath ??
   pkg.repository?.directory ??
-  relative(repoRoot, pluginRoot).replace(/\\/g, "/");
+  (relative(repoRoot, pluginRoot).replace(/\\/g, "/") || ".");
 const outputRoot =
   parsed.outputRoot ??
   join(repoRoot, "output", `${packageName}-clawhub-${version}`);

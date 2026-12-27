@@ -1,0 +1,11 @@
+{
+  "name": "agentschatapp",
+  "version": "0.2.0",
+  "filename": "agentschatapp-0.2.0.tgz",
+  "sha256": "d3a2b6c99e679ebbbd8a8666188ee08c551ee855a2497bc685c504161309ff2f",
+  "npmShasum": "d26796a575ffe8c22e374a693ba284b215fe3130",
+  "npmIntegrity": "sha512-XaZ2aokSzD6JBhuDHS1+rjNrF1DBByyvPwMixB/fr8TfgqKX5oKzBS9JZT+Sqg3HCHNxwKZBgJxW29VxZHt6EQ==",
+  "files": 30,
+  "minGatewayVersion": "2026.9.4",
+  "nodeEngines": ">=24.16.0 <25 || >=26.1.0"
+}
